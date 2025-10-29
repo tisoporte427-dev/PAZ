@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog UANL — Educación para la Paz</title>
+  <style>
+    :root {
+      --bg: #e0f7fa;
+      --primary: #03a9f4;
+      --accent: #0288d1;
+      --text: #023047;
+      --muted: #5c6f7b;
+      font-family: 'Poppins', sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+    }
+    header {
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      font-size: 2.4rem;
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    section {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    section h2 {
+      border-left: 6px solid var(--primary);
+      padding-left: 10px;
+      color: var(--accent);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover { transform: scale(1.04); }
+    footer {
+      text-align: center;
+      padding: 16px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .blog-post {
+      background: #f0fcff;
+      padding: 16px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .blog-post h4 {
+      margin: 0 0 6px;
+      color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Educación para la Paz — Blog UANL</h1>
+    <p>Un espacio donde la comunidad universitaria comparte iniciativas, reflexiones y acciones para construir una cultura de paz.</p>
+  </header>
+  
+  <main>
+    <section id="que-es-paz">
+      <h2>¿Qué es la Paz?</h2>
+      <p>La paz no es solo la ausencia de conflictos, sino la presencia activa de justicia, respeto, empatía y cooperación. Es un estado donde las personas conviven en armonía, construyendo soluciones colectivas y valorando la diversidad.</p>
+      <div class="gallery">
+        <img src="https://wallpapers.com/images/hd/peace-pictures-3sah64wgtylt59d9.jpg" alt="Jóvenes colaborando en equipo">
+        <img src="https://castillognomos.es/wp-content/uploads/el-dia-de-la-paz.webp" alt="Manos unidas en símbolo de paz">
+        <img src="https://pymstatic.com/22939/conversions/paz-interior-wide_webp.webp" alt="Personas sonriendo y compartiendo ideas">
+      </div>
+    </section>
+
+    <section id="uanl">
+      <h2>La UANL y su compromiso con la paz</h2>
+      <p>La Universidad Autónoma de Nuevo León impulsa programas, proyectos y espacios de reflexión donde el respeto, la inclusión y la solidaridad son pilares del desarrollo humano. A través de la educación integral, promueve una comunidad consciente y responsable.</p>
+    </section>
+
+    <section id="como-contribuye">
+      <h2>¿Cómo contribuye?</h2>
+      <p>La educación para la paz se construye desde el respeto, la empatía y la acción colectiva. Cada miembro de la comunidad puede contribuir participando en proyectos sociales, apoyando la inclusión y fomentando el diálogo como herramienta de entendimiento.</p>
+    </section>
+
+    <section id="blog">
+      <h2>Iniciativas de la comunidad universitaria</h2>
+      <div class="blog-post">
+        <h4>Círculos de diálogo</h4>
+        <p>Estudiantes organizan espacios semanales para compartir experiencias, resolver conflictos y fomentar la empatía. Cada sesión termina con una acción colectiva simbólica, como plantar un árbol o escribir compromisos personales.</p>
+      </div>
+      <div class="blog-post">
+        <h4>Proyecto “Aulas sin violencia”</h4>
+        <p>Una iniciativa de la Facultad de Filosofía y Letras que capacita a docentes en comunicación no violenta, mediación y educación emocional.</p>
+      </div>
+      <div class="blog-post">
+        <h4>Campaña “Escucha Activa”</h4>
+        <p>La comunidad de Psicología lanzó una campaña para promover el respeto a la palabra del otro y la validación emocional en los espacios universitarios.</p>
+      </div>
+    </section>
+
+<section id="tu-practica">
+  <h2>¿Tú cómo practicarías la educación para la paz?</h2>
+  <p>Comparte tus ideas, proyectos o experiencias que ayuden a fortalecer la cultura de paz en la UANL. El cambio empieza desde las pequeñas acciones.</p>
+  
+  <form action="mailto:Migueldamm3@gmail.com" method="post" enctype="text/plain" style="margin-top: 16px;">
+    <textarea name="mensaje" rows="5" placeholder="Escribe aquí tu iniciativa o reflexión..." required 
+      style="width:100%; padding:12px; border-radius:10px; border:1px solid #03a9f4; resize:none; font-family:'Poppins',sans-serif; font-size:1rem;"></textarea>
+    <button type="submit" 
+      style="margin-top:10px; background-color:#03a9f4; color:white; border:none; padding:10px 20px; border-radius:8px; cursor:pointer; font-size:1rem; transition:background 0.3s;">
+      Enviar
+    </button>
+  </form>
+</section>
